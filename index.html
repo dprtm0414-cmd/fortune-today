@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오늘의 운세 🔮</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header>
+    <div class="crystal" aria-hidden="true">🔮</div>
+    <h1>오늘의 운세</h1>
+    <p id="today" class="today"></p>
+  </header>
+
+  <section id="form-card" class="card">
+    <h2>생년월일을 알려주세요</h2>
+    <form id="form">
+      <label for="birth">생년월일</label>
+      <input id="birth" type="date" min="1920-01-01" required>
+      <button type="submit" class="btn primary">운세 보기 ✨</button>
+    </form>
+    <p class="hint">같은 날, 같은 생일이면 항상 같은 결과가 나와요.</p>
+  </section>
+
+  <section id="result" class="hidden">
+    <div class="card profile">
+      <div class="badges"><span id="zodiac" class="badge"></span><span id="animal" class="badge"></span></div>
+      <div id="total-score" class="big-score"></div>
+      <p id="total-msg" class="msg"></p>
+    </div>
+
+    <div id="categories" class="grid"></div>
+
+    <div class="card lucky">
+      <h2>🍀 오늘의 행운</h2>
+      <ul id="lucky"></ul>
+    </div>
+
+    <div class="card tip"><span>💬</span><p id="tip"></p></div>
+
+    <div class="actions">
+      <button id="copy" class="btn primary">결과 복사하기 📋</button>
+      <button id="back" class="btn ghost">다시 입력</button>
+    </div>
+  </section>
+
+  <div id="toast" class="toast" role="status"></div>
+  <footer>재미로 보는 운세예요 · 너무 믿지 마세요 😉</footer>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
